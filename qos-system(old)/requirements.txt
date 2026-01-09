@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-openai
+langgraph
+langchain-mcp-adapters
+mcp
+neo4j
+requests
+python-dotenv

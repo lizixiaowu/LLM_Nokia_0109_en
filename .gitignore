@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pid
+
+# Local secrets / local config
+qos-system/.env
+qos-system/mcp.json
+qos-system-lg/.env
+
+# Virtualenv (if you don't want to commit it)
+qos-system/venv/
+
+.DS_Store
+
+# Demo outputs
+qos-system-lg/logs/
+qos-system-lg/.demo_pids

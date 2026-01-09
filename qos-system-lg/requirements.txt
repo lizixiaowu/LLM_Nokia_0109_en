@@ -1,0 +1,11 @@
+google-adk[a2a]
+fastapi
+uvicorn
+pydantic
+langgraph
+langchain
+langchain-openai
+langchain-mcp-adapters
+mcp
+requests
+python-dotenv
